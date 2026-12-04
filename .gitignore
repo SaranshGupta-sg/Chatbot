@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# ML generated files
+models/
+datasets/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# App-generated data
+chatbot.db
+uploads/
+artifacts/
+processed_files/
+generated_code/
+*.joblib
+*.pkl
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
