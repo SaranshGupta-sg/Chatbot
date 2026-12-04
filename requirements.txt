@@ -1,0 +1,23 @@
+# Core app
+streamlit
+pandas
+numpy
+scikit-learn>=1.2
+joblib
+python-dotenv
+openpyxl
+xlrd
+
+# LLM and workflow
+groq
+langchain-core
+langchain-groq
+langgraph
+langgraph-checkpoint-sqlite
+langsmith
+
+# Optional (the app works without them)
+imbalanced-learn
+xgboost
+lightgbm
+catboost
